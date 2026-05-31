@@ -1,5 +1,44 @@
 import type { College } from '@/types/college';
+import srmUni1 from '../images/srm uni1.jpg';
+import srmUni2 from '../images/srm uni2.png';
+import srmUni3 from '../images/srm uni3.jpg';
+import srmUni4 from '../images/srm uni4.jpeg';
+import bitsGoa1 from '../images/bits goa1.jpg';
+import bitsGoa2 from '../images/bits goa2.webp';
+import bitsGoa3 from '../images/bits goa3.webp';
+import bitsGoa4 from '../images/bits goa4.webp';
+import iiitHyderabad1 from '../images/iit hyder1.jpg';
+import iiitHyderabad2 from '../images/iit hyder2.jpeg';
+import iiitHyderabad3 from '../images/iit hyder3.jpg';
+import iiitHyderabad4 from '../images/iit hyder4.jpeg';
 
+import iitBombay from '../images/iit bombay.jpg';
+import iitBombay1 from '../images/iit bombay1.jpg';
+import iitBombay2 from '../images/iit bombay2.jpg';
+import iitBombay3 from '../images/iit bombay3.jpg';
+import iitDelhi from '../images/iit delhi.jpg';
+import iitMadras from '../images/iit madras.jpg';
+import nitTrichy from '../images/nit trichy.jpg';
+import bitsPilani from '../images/bits pilani.jpg';
+import bitsPilani1 from '../images/bits pilani1.jpg';
+import bitsPilani2 from '../images/bits pilani2.jpg';
+import bitsPilani3 from '../images/bits pilani3.jpg';
+import vitVellore from '../images/vit vellore.jpg';
+import srm from '../images/srm.jpeg';
+import bitsGoa from '../images/bits goa.jpg';
+import iiitHyderabad from '../images/iit hyder.jpg';
+import iitDelhi1 from '../images/iit delhi1.jpg';
+import iitDelhi2 from '../images/iit delhi2.jpg';
+import iitDelhi3 from '../images/iit delhi3.jpg';
+import iitMadras1 from '../images/iit madras 1.jpg';
+import iitMadras2 from '../images/iit madras 2.jpg';
+import iitMadras3 from '../images/iit madras 3.jpg';
+import nitTrichy1 from '../images/nit trichy1.jpg';
+import nitTrichy2 from '../images/nit trichy2.jpg';
+import nitTrichy3 from '../images/nit trichy3.jpg';
+import vitVellore1 from '../images/vit vellore1.jpg';
+import vitVellore2 from '../images/vit vellore2.jpg';
+import vitVellore3 from '../images/vit vellore3.jpg';
 export const colleges: College[] = [
   {
     id: 1,
@@ -10,11 +49,13 @@ export const colleges: College[] = [
     placements: '95% placed',
     acceptanceRate: 1,
     yearEstablished: 1958,
-    image: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=80',
+    image: iitBombay.src,
+
+
     gallery: [
-      'https://images.unsplash.com/photo-1519452575417-564c1401ecc0?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1529070538774-1843cb3265df?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1000&q=80'
+      iitBombay1.src,
+      iitBombay2.src,
+      iitBombay3.src
     ],
     overview: 'IIT Bombay is one of India’s premier engineering institutes. It is widely respected for research, placements, and a strong student ecosystem. The campus blends academic excellence with innovation-driven programs.',
     courses: ['Computer Science', 'Electrical Engineering', 'Mechanical Engineering', 'Aerospace Engineering'],
@@ -35,11 +76,11 @@ export const colleges: College[] = [
     placements: '94% placed',
     acceptanceRate: 1.2,
     yearEstablished: 1961,
-    image: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=80',
+    image: iitDelhi.src,
     gallery: [
-      'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1512206311932-1b0f82388050?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1501426026826-31c667bdf23d?auto=format&fit=crop&w=1000&q=80'
+      iitDelhi1.src,
+      iitDelhi2.src,
+      iitDelhi3.src
     ],
     overview: 'IIT Delhi offers world-class engineering education with deep corporate ties and research programs. The campus supports strong placement metrics and interdisciplinary learning paths.',
     courses: ['Civil Engineering', 'Computer Science', 'Chemical Engineering', 'Biotechnology'],
@@ -60,11 +101,13 @@ export const colleges: College[] = [
     placements: '93% placed',
     acceptanceRate: 1.3,
     yearEstablished: 1959,
-    image: 'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=80',
+    image: iitMadras.src,
+
+
     gallery: [
-      'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1485217988980-11786ced9454?auto=format&fit=crop&w=1000&q=80'
+      iitMadras1.src,
+      iitMadras2.src,
+      iitMadras3.src
     ],
     overview: 'IIT Madras is known for strong research culture and global academic collaborations. Its campus is one of the largest, offering rich student activities, startup support, and a supportive learning environment.',
     courses: ['Materials Science', 'Mechanical Engineering', 'Physics', 'Data Science'],
@@ -85,11 +128,13 @@ export const colleges: College[] = [
     placements: '89% placed',
     acceptanceRate: 5,
     yearEstablished: 1964,
-    image: 'https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=1000&q=80',
+    image: nitTrichy.src,
+
+
     gallery: [
-      'https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1526244434298-88fcbcb066b5?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=80'
+      nitTrichy1.src,
+      nitTrichy2.src,
+      nitTrichy3.src
     ],
     overview: 'NIT Trichy is a top NIT with strong engineering programs, excellent placement support, and a vibrant campus community. It balances academic rigor with an accessible learning environment.',
     courses: ['Computer Science', 'Electrical Engineering', 'Chemical Engineering', 'Architecture'],
@@ -110,11 +155,11 @@ export const colleges: College[] = [
     placements: '87% placed',
     acceptanceRate: 2,
     yearEstablished: 1964,
-    image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80',
+    image: bitsPilani.src,
     gallery: [
-      'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1485217988980-11786ced9454?auto=format&fit=crop&w=1000&q=80'
+      bitsPilani1.src,
+      bitsPilani2.src,
+      bitsPilani3.src
     ],
     overview: 'BITS Pilani is a leading private institute with a flexible academic structure and strong industry placements. The campus encourages innovation, entrepreneurship, and global exposure.',
     courses: ['Computer Science', 'Electronics', 'MBA', 'Pharmacy'],
@@ -135,11 +180,11 @@ export const colleges: College[] = [
     placements: '82% placed',
     acceptanceRate: 10,
     yearEstablished: 1984,
-    image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=80',
+    image: vitVellore.src,
     gallery: [
-      'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=80'
+      vitVellore1.src,
+      vitVellore2.src,
+      vitVellore3.src
     ],
     overview: 'VIT Vellore is known for strong engineering programs, modern campus facilities, and global partnerships. It drives industry-focused curriculum and professional development for students.',
     courses: ['Computer Science', 'Mechanical Engineering', 'Civil Engineering', 'Bioinformatics'],
@@ -160,11 +205,14 @@ export const colleges: College[] = [
     placements: '78% placed',
     acceptanceRate: 15,
     yearEstablished: 1985,
-    image: 'https://images.unsplash.com/photo-1512206311932-1b0f82388050?auto=format&fit=crop&w=1000&q=80',
+    image: srm.src,
+
+
     gallery: [
-      'https://images.unsplash.com/photo-1512206311932-1b0f82388050?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1526244434298-88fcbcb066b5?auto=format&fit=crop&w=1000&q=80'
+      srmUni1.src,
+      srmUni2.src,
+      srmUni3.src,
+      srmUni4.src
     ],
     overview: 'SRM Institute blends industry-aligned engineering programs with academics and extracurricular learning. It is a popular choice for students seeking strong placement support in southern India.',
     courses: ['Electronics', 'Computer Science', 'Information Technology', 'Management Studies'],
@@ -185,11 +233,12 @@ export const colleges: College[] = [
     placements: '85% placed',
     acceptanceRate: 4,
     yearEstablished: 2004,
-    image: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80',
+    image: bitsGoa.src,
     gallery: [
-      'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=80'
+      bitsGoa1.src,
+      bitsGoa2.src,
+      bitsGoa3.src,
+      bitsGoa4.src
     ],
     overview: 'BITS Goa offers modern engineering programs with a coastal campus and strong student life. It focuses on research-driven learning, internships, and global exposure.',
     courses: ['Computer Science', 'Civil Engineering', 'Economics', 'Design'],
@@ -210,11 +259,12 @@ export const colleges: College[] = [
     placements: '90% placed',
     acceptanceRate: 2.5,
     yearEstablished: 1998,
-    image: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=80',
+    image: iiitHyderabad.src,
     gallery: [
-      'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=80',
-      'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1000&q=80'
+      iiitHyderabad1.src,
+      iiitHyderabad2.src,
+      iiitHyderabad3.src,
+      iiitHyderabad4.src
     ],
     overview: 'IIIT Hyderabad is renowned for computer science and interdisciplinary research. The campus emphasizes innovation, startups, and strong placement outcomes in technology roles.',
     courses: ['Computer Science', 'Computational Biology', 'Data Science', 'Cyber Security'],
